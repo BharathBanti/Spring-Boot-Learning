@@ -6,7 +6,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class DiMain {
     public static void main(String[] args) {
         ConfigurableApplicationContext context =
-                new AnnotationConfigApplicationContext("com.banti.spring_core_demo.topic02_di");
+                new AnnotationConfigApplicationContext("com.banti.spring_core_demo.topic01_di");
 
         OrderService orderService = context.getBean(OrderService.class);
         orderService.placeOrder();
